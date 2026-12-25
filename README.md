@@ -1,4 +1,4 @@
-# INFR 3110U Final Exam : Space Invaders Modernization
+Space Invaders Modernization
 
 <img width="1617" height="835" alt="image" src="https://github.com/user-attachments/assets/b8ad9d72-7f91-45a0-9cdb-c369a4974c82" />
 
